@@ -344,7 +344,7 @@ The memory deallocation section also requires improvement: the cleanup loop rele
 The repository is organized as follows:
 
 ```text
-.
+GasCloudCollapse/
 ├── README.md
 ├── GasCloudCollapse.cpp
 └── SpaceBodyInteractionPresentation.pptx
